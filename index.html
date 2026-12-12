@@ -1,5 +1,5 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="id">
 
 <head>
@@ -8,23 +8,18 @@
 
   <!-- FONT -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
   <!-- FONT AWESOME -->
   <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
   <!-- SEO -->
-<meta name="description"
-     content="Website resmi FRKI - Forum Remaja Kebon Indah">
-
-<meta name="keywords"
-     content="FRKI, Forum Remaja Kebon Indah, pemuda, Kebon Indah, organisasi remaja">
-
+  <meta name="description" content="Website resmi FRKI - Forum Remaja Kebon Indah">
+  <meta name="keywords" content="FRKI, Forum Remaja Kebon Indah, pemuda, Kebon Indah, organisasi remaja">
   <meta name="author" content="FRKI">
 
-  <title>FRKI — Homepage </title>
+  <title>FRKI — Homepage</title>
 
   <!-- CSS -->
   <link rel="stylesheet" href="style.css">
@@ -32,459 +27,467 @@
 
 <body>
 
-<!-- =====================================================
-     NAVBAR
-===================================================== -->
-<header class="navbar">
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-wrapper">
 
-  <div class="container nav-wrapper">
+      <a href="#beranda" class="logo">
+        <img src="asset/frki.png" alt="Logo FRKI">
+        <span>FRKI</span>
+      </a>
 
-<!-- LOGO -->
-<div class="logo">
-
-  <img
-    src="assets/frki.png"
-    alt="Logo FRKI">
-
-  <span>FRKI</span>
-
-</div>
-
-
-<!-- MENU -->
-<ul class="menu">
-
-  <li>
-    <a href="#">Beranda</a>
-  </li>
-
-  <li>
-    <a href="#tentang">Tentang</a>
-  </li>
-
-  <li>
-    <a href="#kegiatan">Kegiatan</a>
-  </li>
-
-  <li>
-    <a href="#galeri">Galeri</a>
-  </li>
-
-  <li>
-    <a href="#kontak">Kontak</a>
-  </li>
-
-</ul>
-
-
-<!-- INSTAGRAM -->
-<a
-  href="https://instagram.com/frki_003"
-  target="_blank"
-  rel="noopener"
-  class="ig-btn">
-
-  <i class="fa-brands fa-instagram"></i>
-
-  Instagram
-
-</a>
-
-  </div>
-
-</header>
-
-<!-- =====================================================
-     HAMBURGER MENU MOBILE
-===================================================== -->
-<button class="menu-toggle"
+      <!-- HAMBURGER MOBILE -->
+      <button
+        class="menu-toggle"
         id="menuToggle"
+        type="button"
         aria-label="Buka menu"
         aria-expanded="false"
         aria-controls="menu">
-  <span></span>
-  <span></span>
-  <span></span>
-</button>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-<nav class="menu" id="menu">
-  <a href="#beranda">Beranda</a>
-  <a href="#tentang">Tentang</a>
-  <a href="#kegiatan">Kegiatan</a>
-  <a href="#galeri">Galeri</a>
-  <a href="#kontak">Kontak</a>
-  <a href="#video">Video</a>
-</nav>
+      <!-- MENU NAVIGASI -->
+      <nav class="menu" id="menu">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kegiatan">Kegiatan</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
 
-<!-- =====================================================
-     HERO
-===================================================== -->
-<section class="hero">
+      <!-- INSTAGRAM -->
+      <a
+        href="https://www.instagram.com/frki_003"
+        class="ig-btn"
+        target="_blank"
+        rel="noopener noreferrer">
+        <i class="fa-brands fa-instagram"></i>
+        <span>Instagram</span>
+      </a>
 
-  <!-- BACKGROUND SLIDESHOW -->
-
-  <div class="hero-bg">
-<div
-  class="hero-slide active"
-  style="background-image: url('assets/banner.JPG');">
-</div>
-
-<div
-  class="hero-slide"
-  style="background-image: url('assets/banner2.jpeg');">
-</div>
-
-<div
-  class="hero-slide"
-  style="background-image: url('assets/banner3.jpg');">
-</div>
-
-  </div>
-
-  <!-- OVERLAY -->
-
-  <div class="hero-overlay"></div>
-
-  <!-- HERO CONTENT -->
-
-  <div class="hero-content">
-
-<h1>
-  (FRKI) REBORN
-</h1>
-
-<h2>
-  FORUM REMAJA KEBON INDAH
-</h2>
-
-<p>
-  Bersatu • Berkarya • Renyahhh
-</p>
+    </div>
+  </header>
 
 
-<!-- BUTTON -->
+  <!-- HERO -->
+  <section class="hero" id="beranda">
 
-<div class="hero-btn">
+    <div class="hero-bg">
 
-  <a
-    href="#tentang"
-    class="btn">
+      <div
+        class="hero-slide active"
+        style="background-image: url('asset/banner.JPG');">
+      </div>
 
-    Tentang Kami
+      <div
+        class="hero-slide"
+        style="background-image: url('asset/banner2.jpg');">
+      </div>
 
-  </a>
-
-  <a
-    href="#kegiatan"
-    class="btn outline">
-
-    Kegiatan
-
-  </a>
-
-</div>
-
-  </div>
-
-</section>
-
-<!-- =====================================================
-     TENTANG KAMI
-===================================================== -->
-<section
-  id="tentang"
-  class="about">
-
-  <div class="container">
-
-<h2>
-  Tentang Kami
-</h2>
-
-<p>
-  Forum Remaja Kebon Indah (FRKI) merupakan wadah bagi para
-  remaja dan pemuda untuk berkumpul, berkolaborasi, serta
-  berkontribusi positif bagi lingkungan dan masyarakat.
-  FRKI hadir sebagai ruang untuk mempererat kebersamaan,
-  membangun solidaritas, dan mengembangkan potensi generasi
-  muda melalui berbagai kegiatan sosial, olahraga, hiburan,
-  serta kegiatan kemasyarakatan.
-  <br><br>
-
-  Dengan semangat kebersamaan dan gotong royong, kami percaya
-  bahwa pemuda memiliki peran penting dalam menciptakan
-  lingkungan yang lebih aktif, kreatif, dan positif.
-  Melalui setiap kegiatan, FRKI berusaha menjadi tempat bagi
-  generasi muda untuk berkarya, belajar, berorganisasi, dan
-  memberikan manfaat nyata bagi masyarakat.
-  <br><br>
-
-  <strong>
-    Bersama, bergerak, berkarya, dan membangun Kebon Indah
-    yang lebih baik.
-  </strong>
-</p>
-
-  </div>
-
-</section>
-
-<!-- =====================================================
-     KEGIATAN
-===================================================== -->
-<section
-  id="kegiatan"
-  class="kegiatan">
-
-  <div class="container">
-<h2>
-  Kegiatan Terbaru
-</h2>
-<div class="grid-3">
-  <!-- CARD 1 -->
-
-  <div class="card scroll-animate">
-
-    <div class="img-box">
-
-      <img
-        src="assets/krnvl.jpg"
-        alt="Pawai Bendera FRKI">
-
-      <span class="badge">
-        📅 17 Agustus 2026
-      </span>
+      <div
+        class="hero-slide"
+        style="background-image: url('asset/banner3.jpg');">
+      </div>
 
     </div>
 
-    <h3>
-      KARNAVAL RW 01/07 PANUNGGANGAN BARAT
-    </h3>
+    <div class="hero-overlay"></div>
 
-    <p>
-      Pawai bendera Merah Putih bersama Pemuda FRKI
-      dan Karnaval Bersama RW 01/07
-    </p>
+    <div class="hero-content">
 
-  </div>
+      <div class="hero-eyebrow">
+        <span class="hero-dot"></span>
+        FORUM REMAJA KEBON INDAH
+      </div>
 
-  <!-- CARD 2 -->
-  <div class="card scroll-animate">
+      <h1>
+        FRKI<span>RE:BORN.</span>
+      </h1>
 
-    <div class="img-box">
+      <div class="hero-divider"></div>
 
-      <img
-        src="assets/bukber.jpg"
-        alt="Bukber FRKI">
-
-      <span class="badge">
-        📅 8 Maret 2025
-      </span>
-
-    </div>
-
-    <h3>
-      BUKBER PANJANG
-    </h3>
-
-    <p>
-      Buka puasa bersama warga Kebon Indah
-      dan santunan anak yatim.
-    </p>
-
-  </div>
-  <!-- CARD 3 -->
-  <div class="card scroll-animate">
-
-    <div class="img-box">
-
-      <img
-        src="assets/fun.webp"
-        alt="Fun Minisoccer FRKI">
-
-      <span class="badge">
-        📅 2 Juni 2024
-      </span>
-
-    </div>
-
-    <h3>
-      FUN MINISOCCER FRKI
-    </h3>
-
-    <p>
-      Kegiatan olahraga dan kolaborasi
-      antar pemuda.
-    </p>
-
-  </div>
-
-</div>
-  </div>
-</section>
-
-<!-- =====================================================
-     GALERI
-===================================================== -->
-<section
-  id="galeri"
-  class="galeri">
-
-  <div class="container">
-<h2>
-  Galeri Kegiatan Terbaru
-</h2>
-<div class="grid-gallery">
-  <img
-    src="assets/galeri1.jpg"
-    alt="Galeri FRKI 1">
-
-  <img
-    src="assets/galeri2.jpg"
-    alt="Galeri FRKI 2">
-
-  <img
-    src="assets/galeri3.jpg"
-    alt="Galeri FRKI 3">
-
-  <img
-    src="assets/galeri6.jpg"
-    alt="Galeri FRKI 4">
-
-  <img
-    src="assets/galeri4.jpg"
-    alt="Galeri FRKI 5">
-
-  <img
-    src="assets/galeri7.jpeg"
-    alt="Galeri FRKI 6">
-
-</div>
-  </div>
-</section>
-
-<!-- =====================================================
-     LIGHTBOX
-===================================================== -->
-<div
-  id="lightbox"class="lightbox">
-
-  <span class="close">
-    &times;
-  </span>
-
-<img
- class="lightbox-img"
- id="lightbox-img"
- src=""
- alt="">
-
-</div>
-
-<!-- =====================================================
-     FOOTER
-===================================================== -->
-<footer id="kontak">
-
-  <div class="container footer">
-
-<!-- ABOUT -->
-
-<div class="footer-box">
-
-  <h3>
-    Forum Remaja Kebon Indah
-  </h3>
-
-  <p>
-    Wadah pemuda untuk berkembang,
-    berkarya, dan memberikan manfaat
-    bagi masyarakat RT 003.
-  </p>
-
-</div>
-
-<!-- CONTACT -->
-<div class="footer-box footer-contact">
-
-  <h4>
-    CONTACT US
-  </h4>
-
-  <div class="contact-item">
-
-    <i class="fa-regular fa-envelope"></i>
-
-    <div>
-
-      <span>
-        Email
-      </span>
+      <h2>
+        Bersatu dalam kebersamaan,<br>
+        bergerak untuk perubahan.
+      </h2>
 
       <p>
-        frki_003@gmail.com
+        Ruang bagi generasi muda untuk berkumpul,
+        berkarya, berkolaborasi, dan memberikan
+        kontribusi positif bagi lingkungan.
       </p>
+
+      <div class="hero-btn">
+
+        <a href="#tentang" class="btn">
+          Tentang Kami
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <a href="#kegiatan" class="btn outline">
+          Jelajahi Kegiatan
+        </a>
+
+      </div>
+
+      <div class="hero-bottom">
+        <span>BERSATU • BERKARYA • RENYAHHH</span>
+        <span class="hero-scroll">
+          SCROLL TO EXPLORE
+          <i class="fa-solid fa-arrow-down"></i>
+        </span>
+      </div>
 
     </div>
 
-  </div>
+    <div class="hero-number">003 — FRKI</div>
 
-  <div class="contact-item">
+  </section>
 
-    <i class="fa-brands fa-whatsapp"></i>
 
-    <div>
+  <!-- TENTANG KAMI -->
+  <section id="tentang" class="about">
 
-      <span>
-        WhatsApp
-      </span>
+    <div class="container about-wrapper">
 
-      <p>
-        0856-9457-7695
-      </p>
+      <div class="about-heading">
+        <span class="about-label">MENGENAL KAMI</span>
+        <h2>Tentang<br><span>FRKI.</span></h2>
+        <div class="about-line"></div>
+      </div>
+
+      <div class="about-content">
+
+        <p>
+          Forum Remaja Kebon Indah (FRKI) merupakan wadah bagi para
+          remaja dan pemuda untuk berkumpul, berkolaborasi, serta
+          berkontribusi positif bagi lingkungan dan masyarakat.
+          FRKI hadir sebagai ruang untuk mempererat kebersamaan,
+          membangun solidaritas, dan mengembangkan potensi generasi
+          muda melalui berbagai kegiatan sosial, olahraga, hiburan,
+          serta kegiatan kemasyarakatan.
+        </p>
+
+        <p>
+          Dengan semangat kebersamaan dan gotong royong, kami percaya
+          bahwa pemuda memiliki peran penting dalam menciptakan
+          lingkungan yang lebih aktif, kreatif, dan positif.
+          Melalui setiap kegiatan, FRKI berusaha menjadi tempat bagi
+          generasi muda untuk berkarya, belajar, berorganisasi, dan
+          memberikan manfaat nyata bagi masyarakat.
+        </p>
+
+        <strong>
+          Bersama, bergerak, berkarya, dan membangun Kebon Indah
+          yang lebih baik.
+        </strong>
+
+      </div>
 
     </div>
 
+  </section>
+
+
+  <!-- KEGIATAN -->
+  <section id="kegiatan" class="kegiatan">
+
+    <div class="container">
+
+      <h2>Kegiatan Terbaru</h2>
+
+      <div class="grid-3">
+
+        <!-- CARD 1 -->
+        <div class="card scroll-animate">
+
+          <div class="img-box">
+
+            <img src="asset/kranaval.jpg" alt="Pawai Bendera FRKI">
+
+            <span class="badge">
+              📅 17 Agustus 2026
+            </span>
+
+          </div>
+
+          <h3>KARNAVAL RW 01/07 PANUNGGANGAN BARAT</h3>
+
+          <p>
+            Pawai bendera Merah Putih bersama Pemuda FRKI
+            dan Karnaval Bersama RW 01/07
+          </p>
+
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card scroll-animate">
+
+          <div class="img-box">
+
+            <img src="asset/bukber.jpg" alt="Bukber FRKI">
+
+            <span class="badge">
+              📅 8 Maret 2025
+            </span>
+
+          </div>
+
+          <h3>BUKBER PANJANG</h3>
+
+          <p>
+            Buka puasa bersama warga Kebon Indah
+            dan santunan anak yatim.
+          </p>
+
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card scroll-animate">
+
+          <div class="img-box">
+
+            <img src="asset/fun.jpg" alt="Fun Minisoccer FRKI">
+
+            <span class="badge">
+              📅 2 Juni 2024
+            </span>
+
+          </div>
+
+          <h3>FUN MINISOCCER FRKI</h3>
+
+          <p>
+            Kegiatan olahraga dan kolaborasi
+            antar pemuda.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- GALERI -->
+  <section id="galeri" class="galeri">
+
+    <div class="container">
+
+      <h2>Galeri Kegiatan Terbaru</h2>
+
+      <div class="grid-gallery">
+
+        <img src="asset/galeri1.jpg" alt="Galeri FRKI 1">
+        <img src="asset/galeri2.jpg" alt="Galeri FRKI 2">
+        <img src="asset/galri3.jpg" alt="Galeri FRKI 3">
+        <img src="asset/gleri4.jpg" alt="Galeri FRKI 4">
+        <img src="asset/gleri5.jpg" alt="Galeri FRKI 5">
+        <img src="asset/galeri6.jpeg" alt="Galeri FRKI 6">
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox">
+
+    <span class="close">&times;</span>
+
+    <img
+      class="lightbox-img"
+      id="lightbox-img"
+      src=""
+      alt="">
+
   </div>
 
-</div>
 
-<!-- MAP -->
-<div class="footer-box">
+  <!-- FOOTER -->
+  <footer id="kontak">
 
-  <h4>
-    Lokasi Sekretariat
-  </h4>
+    <div class="container footer">
+
+      <!-- ABOUT -->
+      <div class="footer-box">
+
+        <h3>Forum Remaja Kebon Indah</h3>
+
+        <p>
+          Wadah pemuda untuk berkembang,
+          berkarya, dan memberikan manfaat
+          bagi masyarakat RT 003.
+        </p>
+
+      </div>
+
+      <!-- CONTACT -->
+      <div class="footer-box footer-contact">
+
+        <h4>CONTACT US</h4>
+
+        <div class="contact-item">
+
+          <i class="fa-regular fa-envelope"></i>
+
+          <div>
+            <span>Email</span>
+            <p>frki_003@gmail.com</p>
+          </div>
+
+        </div>
+
+        <div class="contact-item">
+
+          <i class="fa-brands fa-whatsapp"></i>
+
+          <div>
+            <span>WhatsApp</span>
+            <p>0856-9457-7695</p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- MAP -->
+      <div class="footer-box">
+
+        <h4>Lokasi Sekretariat</h4>
+
+        <div class="footer-map">
+
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d247.89572570199311!2d106.627844562925!3d-6.219929043377556!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sid!2sid!4v1782846318042!5m2!1sid!2sid"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="copyright">
+      © Copyright 2026 FRKI
+    </div>
+
+  </footer>
 
 
-  <div class="footer-map">
+  <!-- BACKSOUND FRKI -->
+  <div class="music-control">
 
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d247.89572570199311!2d106.627844562925!3d-6.219929043377556!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sid!2sid!4v1782846318042!5m2!1sid!2sid"
-      loading="lazy"
-      allowfullscreen>
-    </iframe>
+    <audio id="backsound" loop preload="none">
+      <source src="asset/backsound.mp3" type="audio/mpeg">
+    </audio>
+
+    <button
+      id="musicToggle"
+      type="button"
+      aria-label="Putar musik"
+      aria-pressed="false">
+
+      <i class="fa-solid fa-play"></i>
+      <span>MUSIC</span>
+
+    </button>
 
   </div>
 
-</div>
 
-  </div>
+  <!-- JAVASCRIPT WEBSITE -->
+  <script src="script.js"></script>
 
-  <!-- COPYRIGHT -->
-  <div class="copyright">
 
-© Copyright 2026 FRKI
+  <!-- JAVASCRIPT BACKSOUND -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
 
-  </div>
+      const backsound = document.getElementById("backsound");
+      const musicToggle = document.getElementById("musicToggle");
 
-</footer>
+      if (!backsound || !musicToggle) return;
 
-<!-- =====================================================
-     JAVASCRIPT
-===================================================== -->
-<script src="script.js"></script>
+      const icon = musicToggle.querySelector("i");
+      const label = musicToggle.querySelector("span");
+
+      function updateMusicButton(isPlaying) {
+
+        icon.classList.toggle("fa-play", !isPlaying);
+        icon.classList.toggle("fa-pause", isPlaying);
+
+        label.textContent = isPlaying ? "PAUSE" : "MUSIC";
+
+        musicToggle.classList.toggle("playing", isPlaying);
+
+        musicToggle.setAttribute(
+          "aria-pressed",
+          String(isPlaying)
+        );
+
+        musicToggle.setAttribute(
+          "aria-label",
+          isPlaying ? "Jeda musik" : "Putar musik"
+        );
+
+      }
+
+      musicToggle.addEventListener("click", async function () {
+
+        if (backsound.paused) {
+
+          try {
+
+            await backsound.play();
+            updateMusicButton(true);
+
+          } catch (error) {
+
+            console.error("Gagal memutar backsound:", error);
+
+            alert(
+              "Musik gagal diputar. Periksa file asset/backsound.mp3 dan format musiknya."
+            );
+
+          }
+
+        } else {
+
+          backsound.pause();
+          updateMusicButton(false);
+
+        }
+
+      });
+
+      backsound.addEventListener("play", function () {
+        updateMusicButton(true);
+      });
+
+      backsound.addEventListener("pause", function () {
+        updateMusicButton(false);
+      });
+
+      backsound.addEventListener("error", function () {
+        console.error(
+          "File backsound tidak ditemukan atau tidak dapat dibaca."
+        );
+      });
+
+    });
+  </script>
 
 </body>
-
 </html>
+
